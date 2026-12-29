@@ -1,0 +1,63 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+MLProject/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Packaging & Build Artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+.installed.cfg
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Machine Learning Models, Data & Logs (TensorFlow, XGBoost, Scikit-Learn)
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.model
+*.ubj
+*.onnx
+*.csv
+*.parquet
+*.feather
+*.sqlite
+*.db
+logs/
+runs/
+tensorboard_logs/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDEs & Editors (VS Code, PyCharm)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific files (Windows & macOS)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
