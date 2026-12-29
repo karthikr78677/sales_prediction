@@ -34,7 +34,6 @@ dist/
 *.h5
 *.keras
 *.pkl
-*.joblib
 *.model
 *.ubj
 *.onnx
